@@ -8,6 +8,7 @@ import DataTable from "@/components/DataTable";
 import { InfoBox, WarningBox } from "@/components/InfoBox";
 import CompanyCard from "@/components/CompanyCard";
 import { Car, DollarSign, MapPin } from "lucide-react";
+import PriceLine from "@/components/PriceLine";
 
 const Index = () => {
   const breadcrumbSchema =
@@ -39,7 +40,7 @@ const Index = () => {
 
       <HeroSection
         title="Chios Car Rental"
-        subtitle={<><p className="text-white drop-shadow-md">A live 7 July 2026 check found 11 offers for Chios from €92.84/day for an Opel Corsa, median €108.54/day — mid-summer island supply is tight and prices sit well above the €22/day shoulder-season rate, so book weeks ahead. Renting a car in Chios is still the most practical way to reach the island’s beaches, mountain villages, and monasteries because public buses are limited outside Chios Town. A pre-booked vehicle at Chios Airport helps you avoid queue time, compare CDW and SCDW options before arrival, and start driving immediately after landing at JKH (ICAO: LGHI), also called "Omiros" Airport.</p></>}
+        subtitle={<><p className="text-white drop-shadow-md"><PriceLine className="font-semibold" />{" "}Peak summer costs more: a check on 7 July 2026 found 11 offers for Chios from €92.84/day for an Opel Corsa, median €108.54/day — mid-summer island supply is tight and prices sit well above the €22/day shoulder-season rate, so book weeks ahead. Renting a car in Chios is still the most practical way to reach the island’s beaches, mountain villages, and monasteries because public buses are limited outside Chios Town. A pre-booked vehicle at Chios Airport helps you avoid queue time, compare CDW and SCDW options before arrival, and start driving immediately after landing at JKH (ICAO: LGHI), also called "Omiros" Airport.</p></>}
         image="/1.webp"
         imageAlt="Aerial view of Chios Town harbour at golden hour with mountains in the distance"
         ctaText="Compare Car Rental Deals"
