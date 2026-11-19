@@ -74,8 +74,8 @@ const ParkingAndFuelGuide = () => {
 
       <AffiliateWidget />
 
-      <div className="intro-section container mx-auto px-4 pt-8">
-        <p className="text-gray-700 leading-relaxed"><strong>Checked November 2026:</strong> Chios Town’s only documented controlled parking is the card-based zone around the Municipal Garden and Karpasias Street (weekdays and Saturdays, shop hours); the Municipality publishes no tariff. On 17 November 2026 unleaded 95 averaged €1.971/L and diesel €2.032/L on Chios, against €1.961 and €2.034 nationally (fuelprices.gr).</p>
+      <div className="container pt-8">
+        <p className="text-gray-700 leading-relaxed"><strong>Checked November 2026:</strong> Chios Town’s only documented controlled parking is the card-based zone around the Municipal Garden and Karpasias Street (weekdays and Saturdays, shop hours); we found no published tariff. On 17 November 2026 unleaded 95 averaged €1.971/L and diesel €2.032/L on Chios, against €1.961 and €2.034 nationally (fuelprices.gr).</p>
       </div>
 
       <Section
