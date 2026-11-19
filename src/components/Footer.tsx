@@ -70,7 +70,7 @@ const Footer = () => (
       </div>
 
       <div className="mt-10 pt-6 border-t border-primary-foreground/20 flex flex-col gap-2 text-sm opacity-70">
-        <p>Last updated: August 2026</p>
+        <p>Last updated: November 2026</p>
         <p>&copy; {new Date().getFullYear()} chios-car-rental.com</p>
       </div>
     </div>

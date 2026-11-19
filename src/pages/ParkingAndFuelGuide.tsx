@@ -39,7 +39,7 @@ const ParkingAndFuelGuide = () => {
     "description": "Chios parking and fuel costs are easiest to control when you plan around three facts: Chios Town tickets are concentrated near the port and Aplotaria,",
     "url": "https://chios-car-rental.com/parking-and-fuel-guide",
     "datePublished": "2026-04-22",
-    "dateModified": "2026-04-22",
+    "dateModified": "2026-11-19",
     "publisher": {
       "@type": "Organization",
       "name": "Chios Car Rental",
@@ -74,6 +74,10 @@ const ParkingAndFuelGuide = () => {
 
       <AffiliateWidget />
 
+      <div className="intro-section container mx-auto px-4 pt-8">
+        <p className="text-gray-700 leading-relaxed"><strong>Checked November 2026:</strong> Chios Town’s only documented controlled parking is the card-based zone around the Municipal Garden and Karpasias Street (weekdays and Saturdays, shop hours); the Municipality publishes no tariff. On 17 November 2026 unleaded 95 averaged €1.971/L and diesel €2.032/L on Chios, against €1.961 and €2.034 nationally (fuelprices.gr).</p>
+      </div>
+
       <Section
         icon={<Shield className="w-6 h-6" />}
         title="Greek Parking Rules: Blue, White, and Yellow Lines"
@@ -101,9 +105,9 @@ const ParkingAndFuelGuide = () => {
         title="The Peripheral Lots Locals Use in Chios Town"
         alt
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">Chios Town parking is tightest around Vounaki Square, the port, and the Aplotaria market street, while free perimeter parking is usually easier south of the core and at the north entrance. SMART Rent A Car, Aegean Atsalis, Kampas Rent A Car, and Masticars all advise customers to avoid inner-core circulation during peak ferry arrivals.</p>
-          <CompanyCard><p><strong>South of town — best for mastic-village departures:</strong> Farkaina Lot and the Nautical Club lot (Parking Naftikou Omilou Chiou) are the most useful free options if you want to leave quickly toward Kampos, Vrontados, or the southern villages.</p></CompanyCard>
-          <CompanyCard><p><strong>North entrance — best for Volissos and Pelineon routes:</strong> Ramnis Street and the “Evodos” area give you a practical buffer before the port bottleneck and reduce the chance of circling the central grid.</p></CompanyCard>
+          <p className="text-gray-700 mb-4 leading-relaxed">Chios Town parking is tightest around Vounaki Square, the port, and the Aplotaria market street, while perimeter parking is usually easier south of the core and at the north entrance. SMART Rent A Car, Aegean Atsalis, Kampas Rent A Car, and Masticars all advise customers to avoid inner-core circulation during peak ferry arrivals.</p>
+          <CompanyCard><p><strong>South of town — best for mastic-village departures:</strong> Farkaina Lot and the Nautical Club lot (Parking Naftikou Omilou Chiou) are the most useful municipal lots if you want to leave quickly toward Kampos, Vrontados, or the southern villages.</p></CompanyCard>
+          <CompanyCard><p><strong>North entrance — best for Volissos and Pelineon routes:</strong> Ramnis Street and the “Evodos” area give you a practical buffer before the port bottleneck (we found no published tariff for these lots, so check the signs) and reduce the chance of circling the central grid.</p></CompanyCard>
           <CompanyCard><p><strong>Waterfront access — best for short stays:</strong> Prokymaia and nearby side streets can work for quick errands, but the time limit matters because patrols are common near the taxi rank.</p></CompanyCard>
           <p className="text-gray-700 mb-4 leading-relaxed">The Chios Town parking pattern is a local issue, but it becomes especially important during ferry peaks from Blue Star Ferries, Turyol, Sunrise Lines, and Erturk Lines. If you want a second source of local context, the Piraeus Bank Group Cultural Foundation (PIOP) has documented the island’s built heritage around Kampos and the medieval settlements.</p>
           <WarningBox><p>⚠️ <strong>Warning:</strong> A parking spot that looks empty in central Chios Town may still be illegal if it blocks access, sits on yellow lines, or sits too close to an intersection. Under Greek enforcement practice, a ticket plus plate removal is the expensive outcome, not a warning.</p></WarningBox>
@@ -144,9 +148,10 @@ const ParkingAndFuelGuide = () => {
         icon={<Car className="w-6 h-6" />}
         title="Where Are the Cheapest Petrol Stations on Chios?"
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">April 2026 price checks show a clear spread between central, inland, and airport-area stations, with the most expensive fuel usually appearing near Kontari and Leoforos Enoseos. For rental-car returns, the cheapest practical refuel is often EL.IN Veriti 41 before you head back toward the airport or ferry terminal.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">April 2026 station price checks (below, dated) show a clear spread between central, inland, and airport-area stations, with the most expensive fuel usually appearing near Kontari and Leoforos Enoseos. For rental-car returns, the cheapest practical refuel is often EL.IN Veriti 41 before you head back toward the airport or ferry terminal.</p>
           <DataTable headers={["Station Brand", "Address", "Euro 95 (Unleaded)", "Diesel", "Date"]} rows={[["EL.IN", "Veriti 41, Chios Town", "\u20ac1.939", "\u20ac1.950", "19 Apr 2026"], ["Independent", "Kampos District", "\u20ac2.049", "\u20ac1.994", "15 Apr 2026"], ["EKO", "Kontari (near airport)", "\u20ac2.078", "\u20ac1.998", "19 Apr 2026"], ["Independent", "Leoforos Enoseos 52", "\u20ac2.099", "\u20ac2.030", "16 Apr 2026"], ["Independent", "Kalouta 16, Chios Town", "\u20ac2.106", "\u20ac2.051", "19 Apr 2026"], ["National Greek Average", "-", "\u20ac2.062", "\u20ac2.058", "13 Apr 2026"]]} />
           <p className="text-gray-700 mb-4 leading-relaxed">The price spread is <strong>€0.167 per litre</strong> between EL.IN Veriti 41 and Kalouta 16, which equals <strong>€6.68</strong> on a 40-litre refill. If you are driving back from the north, the saving can be larger once you factor in detours to the airport road.</p>
+          <InfoBox><p>⛽ <strong>Update, 17 November 2026:</strong> the Ministry’s daily bulletin (fuelprices.gr) lists Chios prefecture averages of <strong>€1.971/L for unleaded 95</strong> and <strong>€2.032/L for diesel</strong>, against national weighted averages of €1.961 and €2.034. Chios petrol is about €0.01 above the national figure and diesel about €0.002 below, so there is no big island premium. The bulletin gives prefecture averages only, not station-by-station prices; the station table above is from April.</p></InfoBox>
           <WarningBox><p>⚠️ <strong>Warning:</strong> Do not assume that a cheaper-looking station near the terminal is actually cheaper than a town station, because airport-adjacent prices on Leoforos Enoseos and Kontari can be higher than the island average.</p></WarningBox>
           <InfoBox><p>💡 <strong>Tip:</strong> If your rental contract shows a preauthorisation and a fuel-policy deposit, keep the refuel receipt from EL.IN, EKO, or an independent station until the car is checked in. The receiving agent may use that receipt if there is any dispute about the tank level.</p></InfoBox>
       </Section>
@@ -156,9 +161,9 @@ const ParkingAndFuelGuide = () => {
         title="Mastic Village Parking: Stop at the Walls"
         alt
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">The southern mastic villages are the strictest part of the island for cars, and the safest approach is to park before the gates and continue on foot. Mesta, Pyrgi, Olympi, Kalamoti, and Armolia all have heritage streets where vehicle access is forbidden inside the old settlement core.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">The southern mastic villages are the strictest part of the island for cars, and the safest approach is to park before the gates and continue on foot. Mesta, Pyrgi, Olympi, Kalamoti, and Armolia all have narrow medieval lanes inside the old settlement core that were never designed for cars.</p>
           <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-            <li><strong>Mesta, Pyrgi, and Olympi:</strong> Park outside the fortified entrances, because the internal lanes are not designed for cars and are legally off-limits.</li>
+            <li><strong>Mesta, Pyrgi, and Olympi:</strong> Park outside the fortified entrances, because the internal lanes are too narrow for cars; follow any local access signs.</li>
             <li><strong>Kalamoti and Armolia:</strong> Use the signed outer parking areas and continue on foot into the village center.</li>
             <li><strong>Chios Mastic Museum near Pyrgi:</strong> This modern site has a proper parking lot, making it a convenient cultural stop before or after the villages.</li>
             <li><strong>Nea Moni monastery:</strong> The unpaved parking area near the entrance fills early, especially when tour buses arrive before 09:30.</li>
@@ -178,6 +183,21 @@ const ParkingAndFuelGuide = () => {
           <p className="text-gray-700 mb-4 leading-relaxed">Greek consumer and road rules also matter: Law 4850/2021 and Law 5209/2025 shape rental and road-use compliance, while the Ministry of Infrastructure and Transport (YPOMEDI), Hellenic Police (EL.AS.), and the HCAA are the main public bodies you may need to reference if a dispute arises. If you want a local trade body point of contact, the Chios Chamber of Commerce is a useful business directory reference.</p>
           <WarningBox><p>⚠️ <strong>Warning:</strong> Rental cars cannot practically cross to Turkey on the Çeşme ferry as a day-trip workaround, so do not assume the vehicle can be taken across the strait without express written permission and correct insurance documentation.</p></WarningBox>
           <InfoBox><p>💡 <strong>Tip:</strong> If you are comparing “full coverage” against a lower daily rate, calculate the real cost by adding the excess/deductible and any preauthorisation hold to the quoted € per day, because the cheapest headline price is not always the lowest total cost.</p></InfoBox>
+      </Section>
+
+      <Section
+        icon={<Building2 className="w-6 h-6" />}
+        title="Chios Parking and Fuel: Quick Answers"
+        alt
+      >
+        <h3 className="text-xl font-bold mt-6 mb-3">Is there a free municipal parking lot in Chios Town?</h3>
+        <p className="text-gray-700 mb-4 leading-relaxed">The Municipality of Chios lists Farkaina and the Nautical Club (NOX) lots as municipal parking at the southern entrance of town, but we found no published tariff, so we cannot confirm they are free. Check the signs at the entrance.</p>
+        <h3 className="text-xl font-bold mt-6 mb-3">Where is paid parking in Chios Town?</h3>
+        <p className="text-gray-700 mb-4 leading-relaxed">The municipality documents controlled, card-based parking around the Municipal Garden and on Karpasias Street, on weekdays and Saturdays during shop hours. A traffic study from 2026 proposes extending it, but no extension has been confirmed.</p>
+        <h3 className="text-xl font-bold mt-6 mb-3">Are there road closures in Chios Town or the mastic villages?</h3>
+        <p className="text-gray-700 mb-4 leading-relaxed">No current official closure notice for Chios Town, Mesta, Pyrgi or Olympi was found in November 2026. The village lanes are very narrow, so park outside and walk in, and follow local signs and police instructions.</p>
+        <h3 className="text-xl font-bold mt-6 mb-3">How much is petrol on Chios in November 2026?</h3>
+        <p className="text-gray-700 mb-4 leading-relaxed">On 17 November 2026 the official average on Chios was €1.971/L for unleaded 95 and €2.032/L for diesel, about the same as the national averages (€1.961 and €2.034).</p>
       </Section>
 
       <div className="flex justify-center pb-12">
