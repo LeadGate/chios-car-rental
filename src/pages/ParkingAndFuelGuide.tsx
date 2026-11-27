@@ -163,7 +163,7 @@ const ParkingAndFuelGuide = () => {
       >
           <p className="text-gray-700 mb-4 leading-relaxed">The southern mastic villages are the strictest part of the island for cars, and the safest approach is to park before the gates and continue on foot. Mesta, Pyrgi, Olympi, Kalamoti, and Armolia all have narrow medieval lanes inside the old settlement core that were never designed for cars.</p>
           <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
-            <li><strong>Mesta, Pyrgi, and Olympi:</strong> Park outside the fortified entrances, because the internal lanes are too narrow for cars; follow any local access signs.</li>
+            <li><strong>Mesta, Pyrgi, and Olympi:</strong> Streets in the old cores of Mesta, Pyrgi and Olympi are medieval and very narrow, and driving inside is usually not possible — park outside the village entrance; follow any local access signs.</li>
             <li><strong>Kalamoti and Armolia:</strong> Use the signed outer parking areas and continue on foot into the village center.</li>
             <li><strong>Chios Mastic Museum near Pyrgi:</strong> This modern site has a proper parking lot, making it a convenient cultural stop before or after the villages.</li>
             <li><strong>Nea Moni monastery:</strong> The unpaved parking area near the entrance fills early, especially when tour buses arrive before 09:30.</li>
