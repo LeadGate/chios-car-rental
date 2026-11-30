@@ -1,10 +1,10 @@
 {
  "city": "Chios",
- "checked": "17 November 2026",
- "checked_iso": "2026-11-17",
- "blurb": "11 cars from €17/day, median about €23/day",
+ "checked": "30 November 2026",
+ "checked_iso": "2026-11-30",
+ "blurb": "11 cars from €17/day, median about €25/day",
  "low": 17,
- "high": 155,
+ "high": 174,
  "currency": "EUR",
  "count": 11,
  "source": "Localrent, all offers for a 7-day hire picked up in 7 days"
