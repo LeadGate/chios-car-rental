@@ -57,7 +57,7 @@ const DayTrips = () => {
         "name": "Where do you park in Mesta, Pyrgi, and Olympi?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Parking is the key practical issue in the mastic villages because the medieval cores were designed for pedestrians, not cars. The Chios municipality signs designated parking areas just outside the walls, and those lots are the correct place to leave a rental car before entering on foot. For island-wide line-marking and fuel-planning details, see [parking and fuel in Chios](/parking-and-fuel-chios), which also helps with EL.IN Veriti 41, EKO Kontari, Leoforos Enoseos Independent, and Kalouta 16 Independent."
+          "text": "Parking is the key practical issue in the mastic villages because the medieval cores were designed for pedestrians, not cars. The Chios municipality signs designated parking areas just outside the walls, and those lots are the correct place to leave a rental car before entering on foot. For island-wide line-marking and fuel-planning details, see parking and fuel in Chios, which also helps with EL.IN Veriti 41, EKO Kontari, Leoforos Enoseos Independent, and Kalouta 16 Independent."
         }
       },
       {
@@ -73,7 +73,7 @@ const DayTrips = () => {
         "name": "What about Anavatos, Nea Moni, Avgonyma, and Volissos?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Anavatos is not part of the southern mastic-village circuit, and it works best as a separate mountain excursion from the central part of Chios. The cliffside village sits near the Avgonyma road, and the drive is steeper and tighter than the southern loop, which is why many visitors pair Anavatos with Nea Moni rather than with Mesta or Pyrgi. For mountain-road planning and route confidence, [Chios driving essentials](/chios-driving-essentials) is the best companion page, especially if you are considering a B compact car versus a taller F SUV or R 4×4."
+          "text": "Anavatos is not part of the southern mastic-village circuit, and it works best as a separate mountain excursion from the central part of Chios. The cliffside village sits near the Avgonyma road, and the drive is steeper and tighter than the southern loop, which is why many visitors pair Anavatos with Nea Moni rather than with Mesta or Pyrgi. For mountain-road planning and route confidence, Chios driving essentials is the best companion page, especially if you are considering a B compact car versus a taller F SUV or R 4×4."
         }
       },
       {
@@ -89,7 +89,7 @@ const DayTrips = () => {
         "name": "Can this itinerary fit around a ferry or flight?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes: a same-day departure can work if your rental pickup and drop-off are timed around the airport or ferry terminal, but you should keep a buffer for traffic and inspection time. Chios is served by ferries such as Blue Star Ferries, Turyol, Sunrise Lines, and Erturk Lines (Turyol’s published tariff for a car on the Çeşme–Chios line is €100 one way or €150 return), and by flights through **Omiros** Airport, JKH (ICAO: LGHI), which the Hellenic Civil Aviation Authority (HCAA) lists among the airports operated by the Hellenic Aviation Service Provider (HASP), on a 1,511 m runway suitable for Airbus A320 operations. For arrivals by air, [Chios airport car rental](/chios-airport-car-rental) is the best planning page; for departures by road, the current Chios rules in [Chios driving essentials](/chios-driving-essentials) help with speed limits and return timing."
+          "text": "Yes: a same-day departure can work if your rental pickup and drop-off are timed around the airport or ferry terminal, but you should keep a buffer for traffic and inspection time. Chios is served by ferries such as Blue Star Ferries, Turyol, Sunrise Lines, and Erturk Lines (Turyol’s published tariff for a car on the Çeşme–Chios line is €100 one way or €150 return), and by flights through **Omiros** Airport, JKH (ICAO: LGHI), which the Hellenic Civil Aviation Authority (HCAA) lists among the airports operated by the Hellenic Aviation Service Provider (HASP), on a 1,511 m runway suitable for Airbus A320 operations. For arrivals by air, Chios airport car rental is the best planning page; for departures by road, the current Chios rules in Chios driving essentials help with speed limits and return timing."
         }
       },
       {

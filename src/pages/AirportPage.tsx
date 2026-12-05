@@ -73,7 +73,7 @@ const AirportPage = () => {
         "name": "How Do I Get from JKH to Common Destinations?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A rental car from **JKH** gives access to the entire island, from the **Pelineon mountain range** in the north to the mastic villages in the south. From the airport, the simplest island loop is southbound toward **Pyrgi**, **Mesta**, **Olympi**, **Kalamoti**, and **Armolia**, or westbound toward **Avgonyma**, **Anavatos**, **Volissos**, and **Mavra Volia**. For a deeper itinerary, combine the airport pickup with [Chios driving essentials](/chios-driving-essentials) and [the mastic villages road trip](/mastic-villages-road-trip)."
+          "text": "A rental car from **JKH** gives access to the entire island, from the **Pelineon mountain range** in the north to the mastic villages in the south. From the airport, the simplest island loop is southbound toward **Pyrgi**, **Mesta**, **Olympi**, **Kalamoti**, and **Armolia**, or westbound toward **Avgonyma**, **Anavatos**, **Volissos**, and **Mavra Volia**. For a deeper itinerary, combine the airport pickup with Chios driving essentials and the mastic villages road trip."
         }
       },
       {
