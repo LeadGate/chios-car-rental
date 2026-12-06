@@ -346,15 +346,16 @@ Driving on Chios in 2025 is governed by Greece’s new Highway Code, **Law 5209/
 
 | Violation | Base Fine | Repeat within 5 Years |
 | :--- | :--- | :--- |
-| Mobile phone use without hands-free | €350 + 30-day licence & registration withdrawal | Up to €2,000 + 1-year licence withdrawal (3rd offence in 5 years) |
+| Mobile phone use without hands-free | €350 + 30-day licence withdrawal | Up to €2,000 + 1-year licence withdrawal (3rd offence in 5 years) |
 | Running a red light | €700 + 60-day licence withdrawal | — |
-| Running a STOP sign | €350 + 30-day licence & registration withdrawal (€700 + 60 days if it causes a crash) | — |
+| Running a STOP sign | €350 + 30-day licence withdrawal (€700 + 60 days if it causes a crash) | — |
 | Seatbelt or child restraint omission | €350 + 30-day licence withdrawal (driver/child seat); €150 (passenger) | Higher cumulative exposure |
-| Illegal overtaking on a solid line | €700 + 30-day licence withdrawal | Higher cumulative exposure |
-| DUI (0.50–0.80 g/L BAC) | €350 + 30-day licence & registration withdrawal | Higher BAC bands: €700 + 90 days (0.80–1.10 g/L); €1,200 + 180 days + imprisonment (>1.10 g/L) |
+| Crossing a solid line to overtake | €150 + 20-day licence withdrawal (€700 + 30 days for dangerous overtaking, e.g. near a bend or crest) | Higher cumulative exposure |
+| DUI (0.50–0.80 g/L BAC) | €350 + 30-day licence withdrawal | Higher BAC bands: €700 + 90 days (0.80–1.10 g/L); €1,200 + 180 days + imprisonment (>1.10 g/L) |
 | Speeding up to 20 km/h over limit | €150 (no licence withdrawal) | — |
 | Speeding 21–30 km/h over limit | €150 + 20-day licence withdrawal | — |
-| Speeding over 30 km/h above limit | €350 + 30-day licence & registration withdrawal | — |
+| Speeding 31–50 km/h over limit | €350 + 30-day licence withdrawal | — |
+| Speeding more than 50 km/h over limit | €700 + 60-day licence withdrawal | — |
 
 **Exception:** A rental car company may also charge an administrative fee for processing a police notice or camera fine, and that fee is separate from the state fine. **Piraeus Bank Group Cultural Foundation (PIOP)** material on Chios heritage routes is useful for planning, but it does not change the penalties.
 
