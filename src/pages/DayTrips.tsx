@@ -65,7 +65,7 @@ const DayTrips = () => {
         "name": "What is the Chios Mastic Museum like?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The **Mastic Museum Chios** is a modern museum operated by the Piraeus Bank Group Cultural Foundation (PIOP), and it is the strongest single E-E-A-T-style evidence point in the itinerary because it documents how “mastiha” is cultivated, harvested, and used. The museum sits near Pyrgi in the Rachi area, and it is easy to fit into a southern loop without adding much extra driving."
+          "text": "The **Mastic Museum Chios** is a modern museum operated by the Piraeus Bank Group Cultural Foundation (PIOP), and it is the most informative stop in the itinerary because it documents how “mastiha” is cultivated, harvested, and used. The museum sits near Pyrgi in the Rachi area, and it is easy to fit into a southern loop without adding much extra driving."
         }
       },
       {
@@ -170,7 +170,7 @@ const DayTrips = () => {
         title="What is the Chios Mastic Museum like?"
         alt
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">The <strong>Mastic Museum Chios</strong> is a modern museum operated by the Piraeus Bank Group Cultural Foundation (PIOP), and it is the strongest single E-E-A-T-style evidence point in the itinerary because it documents how “mastiha” is cultivated, harvested, and used. The museum sits near Pyrgi in the Rachi area, and it is easy to fit into a southern loop without adding much extra driving.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">The <strong>Mastic Museum Chios</strong> is a modern museum operated by the Piraeus Bank Group Cultural Foundation (PIOP), and it is the most informative stop in the itinerary because it documents how “mastiha” is cultivated, harvested, and used. The museum sits near Pyrgi in the Rachi area, and it is easy to fit into a southern loop without adding much extra driving.</p>
           <DataTable headers={["Detail", "Value"]} rows={[["Operator", "Piraeus Bank Group Cultural Foundation (PIOP)"], ["Location", "Rachi, south of Pyrgi"], ["Opening days", "Daily except Tuesday"], ["Summer hours", "1 March\u201315 October, 10:00\u201318:00"], ["Winter hours", "16 October\u201328 February, 10:00\u201317:00"], ["Entry fee", "\u20ac8 adult, \u20ac4 concession"], ["Parking", "Large free car park on site"]]} />
           <CompanyCard><p><strong>Exhibits:</strong> The museum uses audiovisual displays and artifacts to explain the resin cycle from tree “tears” to food, medicine, and cosmetics.</p></CompanyCard>
           <CompanyCard><p><strong>Use case:</strong> If you are planning a same-day return, the museum is a low-friction anchor because the on-site car park is easier than village parking in Pyrgi or Mesta.</p></CompanyCard>
