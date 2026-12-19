@@ -3,14 +3,14 @@ import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
-  { label: "Airport", path: "/chios-airport-car-rental" },
-  { label: "Driving Tips", path: "/driving-in-chios" },
-  { label: "Day Trips", path: "/day-trips-from-chios" },
-  { label: "Parking & Fuel", path: "/parking-and-fuel-guide" },
-  { label: "FAQ", path: "/chios-car-rental-faq" },
-  { label: "Car on Ferry", path: "/rental-car-on-ferry-from-chios" },
-  { label: "About", path: "/about" },
-  { label: "Contact", path: "/contact" },
+  { label: "Airport", path: "/chios-airport-car-rental/" },
+  { label: "Driving Tips", path: "/driving-in-chios/" },
+  { label: "Day Trips", path: "/day-trips-from-chios/" },
+  { label: "Parking & Fuel", path: "/parking-and-fuel-guide/" },
+  { label: "FAQ", path: "/chios-car-rental-faq/" },
+  { label: "Car on Ferry", path: "/rental-car-on-ferry-from-chios/" },
+  { label: "About", path: "/about/" },
+  { label: "Contact", path: "/contact/" },
 ];
 
 const Header = () => {

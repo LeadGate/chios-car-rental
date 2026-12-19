@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 
 const internalLinks = [
-  { label: "Airport", path: "/chios-airport-car-rental" },
-  { label: "Driving Tips", path: "/driving-in-chios" },
-  { label: "Day Trips", path: "/day-trips-from-chios" },
-  { label: "Parking & Fuel", path: "/parking-and-fuel-guide" },
-  { label: "FAQ", path: "/chios-car-rental-faq" },
-  { label: "Car on Ferry", path: "/rental-car-on-ferry-from-chios" },
-  { label: "About", path: "/about" },
-  { label: "Contact", path: "/contact" },
-  { label: "Privacy Policy", path: "/privacy" },
+  { label: "Airport", path: "/chios-airport-car-rental/" },
+  { label: "Driving Tips", path: "/driving-in-chios/" },
+  { label: "Day Trips", path: "/day-trips-from-chios/" },
+  { label: "Parking & Fuel", path: "/parking-and-fuel-guide/" },
+  { label: "FAQ", path: "/chios-car-rental-faq/" },
+  { label: "Car on Ferry", path: "/rental-car-on-ferry-from-chios/" },
+  { label: "About", path: "/about/" },
+  { label: "Contact", path: "/contact/" },
+  { label: "Privacy Policy", path: "/privacy/" },
 ];
 
 const outboundLinks = [
